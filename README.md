@@ -11,7 +11,7 @@ Hi, I'm Rida, a 2nd-year AI & Data Science student.
 - Python
 
 ## Live Website
-(Add your GitHub Pages link here after publishing)
+https://Rida1211.github.io/portfolio/
 
 ## Author
 Rida
