@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rida | Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+            line-height:1.6;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 10%;
+            background:#111827;
+            position:sticky;
+            top:0;
+        }
+
+        nav h2{
+            color:#38bdf8;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:25px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        .hero{
+            min-height:90vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+
+        .hero h1{
+            font-size:55px;
+            margin-bottom:10px;
+        }
+
+        .hero h1 span{
+            color:#38bdf8;
+        }
+
+        .hero h3{
+            margin:15px 0;
+            color:#cbd5e1;
+            font-weight:400;
+        }
+
+        .hero p{
+            max-width:720px;
+            color:#d1d5db;
+            font-size:18px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:30px;
+            padding:12px 30px;
+            background:#38bdf8;
+            color:#0f172a;
+            text-decoration:none;
+            border-radius:8px;
+            font-weight:bold;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:white;
+        }
+
+        section{
+            padding:70px 10%;
+        }
+
+        h2{
+            color:#38bdf8;
+            margin-bottom:20px;
+            font-size:32px;
+        }
+
+        .about p,
+        .contact p{
+            color:#d1d5db;
+            font-size:18px;
+            margin-bottom:15px;
+        }
+
+        .contact a{
+            color:#38bdf8;
+            text-decoration:none;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#111827;
+            color:#94a3b8;
+        }
+
+        @media(max-width:768px){
+
+            nav{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            .hero h1{
+                font-size:40px;
+            }
+
+            .hero p,
+            .about p,
+            .contact p{
+                font-size:16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Rida</h2>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+
+        <h1>Hello, I'm <span>Rida</span></h1>
+
+        <h3>Second-Year AI & Data Science Student | Passionate Learner</h3>
+
+        <p>
+            Welcome to my portfolio! I'm a second-year Artificial Intelligence and Data Science student with a curiosity for technology and a passion for learning. I enjoy exploring programming, web development, and AI while building projects that help me improve my skills. I'm always excited to learn something new and grow as a developer.
+        </p>
+
+        <a href="#contact" class="btn">Get In Touch</a>
+
+    </section>
+
+    <section id="about" class="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am currently pursuing a Bachelor's degree in Artificial Intelligence and Data Science. As a student, I enjoy learning programming concepts, solving coding challenges, and working on projects that strengthen my technical skills. I'm continuously exploring new technologies and look forward to applying my knowledge to real-world problems while growing throughout my academic journey.
+        </p>
+
+    </section>
+
+    <section id="contact" class="contact">
+
+        <h2>Contact</h2>
+
+        <p>📧 Email: <a href="mailto:ridafatema1211@gmail.com">youremail@example.com</a></p>
+
+        
+        <p>💻 GitHub: <a href="https://github.com/Rida1211" target="_blank">github.com/yourusername</a></p>
+
+        <p>📍 Maharashtra, India</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Rida. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
